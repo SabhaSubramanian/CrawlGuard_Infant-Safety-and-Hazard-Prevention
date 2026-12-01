@@ -3,7 +3,7 @@ An Arduino UNO-based infant safety monitoring system designed to detect an infan
 
 **Design Approach**
 
-The system uses two independent monitoring units, each installed near a hazardous-area entrance. Each unit consists of a lower ultrasonic sensor mounted on a scanning servo to detect an infant over a wider area, an upper fixed ultrasonic sensor to detect an adult, and a PIR sensor for supplementary movement detection. If the lower sensor detects an object within the specified range while the upper sensor does not, the system identifies a possible infant presence and activates the barrier, LED, and buzzer. The alarm remains active until the reset button is pressed.
+The system uses two independent monitoring units, each installed near a hazardous-area entrance. Each unit consists of a lower ultrasonic sensor mounted on a scanning servo to detect an infant over a wider area, an upper fixed ultrasonic sensor to detect an adult. If the lower sensor detects an object within the specified range while the upper sensor does not, the system identifies a possible infant presence and activates the barrier, LED, and buzzer. The alarm remains active until the reset button is pressed.
 
 **System Components**
 
@@ -11,4 +11,4 @@ The system consists of an Arduino UNO, four HC-SR04 ultrasonic sensors, two PIR 
 
 **Working Principle**
 
-The system operates under three conditions: lower sensor detection only – possible infant presence detected and alert activated; both lower and upper sensors detect – adult or infant accompanied by an adult, no alert activated; neither sensor detects – normal condition. The PIR sensor provides supplementary movement information and helps vary the buzzer alert.
+The system operates under three conditions: lower sensor detection only – possible infant presence detected and alert activated; both lower and upper sensors detect – adult or infant accompanied by an adult, no alert activated; neither sensor detects – normal condition.
